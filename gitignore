@@ -1,0 +1,6 @@
+*.pth
+results/
+videos/
+__pycache__/
+*.pyc
+.DS_Store
